@@ -1,0 +1,122 @@
+/* === Reset & Umum === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  background: linear-gradient(to top right, #A8D8FF, #D3F3FF);
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* === Kartu Awal === */
+.startCard {
+  background: rgba(255,255,255,0.9);
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  text-align: center;
+  max-width: 400px;
+  animation: fadeIn 1.2s ease;
+}
+
+.startCard h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1E3A8A;
+  margin-bottom: 10px;
+}
+
+.startCard p {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+#playerName {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #4B9CD3;
+  border-radius: 10px;
+  outline: none;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 500;
+}
+
+#btnStart {
+  background: linear-gradient(to right, #4B9CD3, #2A73C5);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+#btnStart:hover {
+  transform: scale(1.05);
+  background: linear-gradient(to right, #2A73C5, #1E50A2);
+}
+
+.music-btn {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background: rgba(255,255,255,0.8);
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+.music-btn:hover {
+  transform: scale(1.1);
+}
+
+/* === Slide Materi === */
+.screen.hidden { display: none; }
+.screen.active { display: block; }
+
+.slideCard {
+  background: rgba(255,255,255,0.95);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.controls button {
+  background: #4B9CD3;
+  border: none;
+  color: white;
+  font-weight: 600;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.controls button:hover {
+  background: #2A73C5;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}

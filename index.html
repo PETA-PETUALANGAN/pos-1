@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Petualangan Aritmatika Sosial</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+
+<!-- Start Screen -->
+<main id="startScreen" class="screen active">
+  <section class="startCard">
+    <img src="https://cdn-icons-png.flaticon.com/512/2831/2831210.png" alt="Icon" width="100" style="margin-bottom:20px" />
+    <h1>🌈 Petualangan Aritmatika Sosial</h1>
+    <p>Siap menjelajahi dunia pasar dan belajar tentang keuntungan, timbangan, dan diskon seru?</p>
+    <label for="playerName">Masukkan nama kamu:</label>
+    <input id="playerName" type="text" placeholder="" autocomplete="off" />
+    <button id="btnStart" class="primaryBtn">🎮 Mulai Petualangan</button>
+  </section>
+</main>
+
+<!-- Slide Screen -->
+<section id="slideScreen" class="screen hidden">
+  <div id="slideContainer" class="slideCard"></div>
+  <div class="controls">
+    <button id="prevBtn" disabled>⬅️ Sebelumnya</button>
+    <button id="nextBtn">Lanjut ➡️</button>
+  </div>
+</section>
+
+<!-- Musik & Kontrol -->
+<audio id="bgMusic" loop>
+  <source src="assets/sounds/happy-kids-background-music.mp3" type="audio/mpeg" />
+  Your browser does not support the audio element.
+</audio>
+
+<button id="musicToggle" class="music-btn" title="Matikan / Nyalakan Musik">🔇</button>
+
+<script src="script.js"></script>
+</body>
+</html>
